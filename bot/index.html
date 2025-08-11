@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MediBot — Simple Medical Chatbot (HTML + CSS)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">⚕︎</div>
+        <div class="titles">
+          <h1 class="site-title">MediBot</h1>
+          <p class="site-subtitle">Educational health assistant — not medical advice</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="chat-card" aria-label="Chat with MediBot">
+        <div class="chat-topbar">
+          <div class="avatar" aria-hidden="true">MB</div>
+          <div class="bot-meta">
+            <strong>MediBot</strong>
+            <span class="status online">Online</span>
+          </div>
+          <div class="spacer"></div>
+          <button type="button" id="toggle-theme" class="icon-btn" title="Toggle theme" aria-label="Toggle theme">🌓</button>
+          <button type="button" id="export-chat" class="icon-btn" title="Export chat" aria-label="Export chat">⬇️</button>
+          <button type="button" id="clear-chat" class="icon-btn" title="Clear chat" aria-label="Clear chat">🗑</button>
+        </div>
+
+        <div class="chat-window" id="chat-window" role="log" aria-live="polite"></div>
+        <button id="scroll-bottom" class="scroll-bottom-btn" aria-label="Scroll to bottom" title="Scroll to bottom">↓</button>
+
+        <div class="quick-prompts" aria-label="Suggested questions">
+          <button type="button">Cold vs flu symptoms</button>
+          <button type="button">When to see a doctor</button>
+          <button type="button">Medication safety</button>
+        </div>
+
+        <form class="chat-input" id="chat-form" action="#" method="post">
+          <input type="text" id="chat-input" name="message" placeholder="Type a message..." autocomplete="off" />
+          <button type="submit">Send</button>
+        </form>
+
+        <p class="note">This demo is front-end only. Messages are handled in your browser and no data is sent to a server. Not medical advice.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="disclaimer">
+        If you are experiencing an emergency, call your local emergency number immediately.
+      </p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
